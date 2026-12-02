@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these tools, please cite them as below."
+title: "ProtocolProbe tools: selftest, discover and protocolprobe-mcp"
+type: software
+authors:
+  - name: "ProtocolProbe"
+repository-code: "https://github.com/protocolprobe/protocolprobe-tools"
+url: "https://protocolprobe.com"
+license: ISC
+abstract: "Three small tools for MCP servers: selftest (test your own server), discover (list the MCP servers on your machine) and protocolprobe-mcp (read-only facts about registry servers)."
+keywords:
+  - "Model Context Protocol"
+  - "MCP"
+  - "security"
