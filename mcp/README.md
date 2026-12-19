@@ -1,5 +1,7 @@
 # protocolprobe-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-protocolprobe-protocolprobe-tools-6dc37de0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-protocolprobe-protocolprobe-tools-6dc37de0)
+
 A small MCP server that lets an AI client read ProtocolProbe's public facts about servers in the official MCP registry. It has four tools. It reads the public ProtocolProbe API (`https://protocolprobe.com/api/v1`) and nothing else.
 
 The facts are read from public records (the registry, npm or PyPI, GitHub) on the dates the answers show. They are facts, not a rating.
